@@ -1,0 +1,23 @@
+version: 2
+
+sources:
+    - name: f1
+      database: formula_one
+      schema: schema_f1
+      tables:
+          - name: races
+          - name: drivers
+          - name: results
+            columns:
+                - name: driver_id
+                  tests:
+                      - relationships:
+                            arguments:
+                                to: source('f1', 'drivers')
+                                field: driver_id
+                - name: race_id
+                  tests:
+                      - relationships:
+                            arguments:
+                                to: source('f1', 'races')
+                                field: race_id
