@@ -4,7 +4,7 @@ SELECT
     round,
     circuit_id,
     "name" as race_name,
-    "date" as race_date,
+    "date"::date as race_date,
     "time" as race_time,
     "url" as race_url
 FROM

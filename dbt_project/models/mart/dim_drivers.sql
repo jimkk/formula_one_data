@@ -1,3 +1,7 @@
+{{config(
+    materialized='table'
+)}}
+
 SELECT
     drivers.*,
     best_year.best_year,

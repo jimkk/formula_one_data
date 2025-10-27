@@ -5,7 +5,7 @@ SELECT
     code,
     forename,
     surname,
-    dob,
+    dob::date,
     nationality,
     "url" as driver_url
 FROM
